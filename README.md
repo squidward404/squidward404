@@ -21,6 +21,6 @@ const atomic = {
   challenge: "Learn new programming language every 5 months."
 }
 ```
-<img src="assets/hello.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+<img src="assets/hello.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you!</b> :)</em>
 
 ---
