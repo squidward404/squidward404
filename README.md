@@ -9,7 +9,6 @@
 
 ```javascript
 const atomic = {
-   pronouns: "He" | "Him",
    code: [Javascript, Typescript, C, C++, Bash, Python, Assembly],
    tools: [Linux, Git, Node, Firebase, Docker],
    architecture: ["microservices", "low-level", "cyber-sec"],
