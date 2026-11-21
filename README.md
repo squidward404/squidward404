@@ -9,7 +9,7 @@
 
 ```javascript
 const atomic = {
-   code: [Javascript, C, C++, Bash, Python, Assembly],
+   code: [C, C++, Bash, Java, Python, Assembly],
    tools: [Linux, Git, Node, Firebase, Docker],
    architecture: ["microservices", "low-level", "cyber-sec"],
    techCommunities: {
