@@ -11,13 +11,13 @@
 const atomic = {
    code: [C, C++, Bash, Java, Python, Assembly],
    tools: [Linux, Git, Node, Firebase, Docker],
-   architecture: ["microservices", "low-level", "cyber-sec"],
+   architecture: ["Systems-engineering", "low-level", "cyber-sec"],
    techCommunities: {
          owner: "BUILDERZ",
          member:"Owlsec",
          forum: "Dread"
    },
-  challenge: "Learn new programming language every 5 months."
+  challenge: "Master standard C and asm."
 }
 ```
 <img src="assets/hello.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you!</b> :)</em>
