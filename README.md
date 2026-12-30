@@ -1,6 +1,6 @@
 <h2>Hi, I'm Befikir! <img src="assets/hacker.gif" width="45"></h2>
 <img align="right" src="assets/coderman.gif" width="270">
-<p><em>Software Enginnering student at <a href="https://www.aastu.edu.et">AASTU</a> <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></em></p>
+<p><em>Software Enginnering student at <a href="https://www.aastu.edu.et" target="_blank">AASTU</a> <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></em></p>
 
 [![Telegram: A_t_o_m_ic](https://img.shields.io/badge/-A_t_o_m_ic-blue?style=flat-square&logo=Telegram&logoColor=white&link=https://t.me/A_t_o_m_ic)](https://t.me/A_t_o_m_ic)
 <img src="https://komarev.com/ghpvc/?username=squidward404&color=00ff9c" alt="Profile views">
